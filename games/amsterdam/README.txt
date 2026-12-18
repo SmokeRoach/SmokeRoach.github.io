@@ -1,4 +1,4 @@
-SmokeRoach: De Wallen — open-world Amsterdam (browser, Three.js)
+SmokeRoach: Amsterdam Roach City — open-world Amsterdam (browser, Three.js)
 
 Play: open index.html over http(s) (any static host). Desktop: WASD/arrows move, mouse look, Shift run,
 Space jump, E/F enter/exit vehicle or interact, M map, Esc pause, Tab players, T chat, V push-to-talk, O open mic.
